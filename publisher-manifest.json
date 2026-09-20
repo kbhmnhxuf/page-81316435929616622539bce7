@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ca692d96b5ed9863613f9038",
+  "owner": "kbhmnhxuf",
+  "repo": "page-81316435929616622539bce7",
+  "title": "SaySS",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "81316435929616622539bce7",
+      "a": "SaySS",
+      "b": "稳定全球clash加速器",
+      "entity": "SaySS",
+      "brand": "SaySS",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a0ca3c84b861560a35ae57d7b3eac90c216f4b44a3495a33f70f9f4ef0f973fc",
+      "content": {
+        "primary_entity": "SaySS",
+        "keyword1": "SaySS",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "覆盖 Clash 生态常见客户端，按设备选型，参照客户端文档导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端与设备选择",
+          "AI_CLOSING_TEXT": "选好套餐，下载客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开启 SaySS 加速体验",
+          "AI_DESCRIPTION": "，围绕 Clash 订阅提供稳定线路，适合跨境办公、流媒体播放和游戏加速。基础版 100GB 流量满足轻量使用，旗舰版 300GB 流量和 IPLC 专线适合多设备用户，团队版 1000GB 流量支持企业定制路由。按设备选择 Clash 客户端，导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量到订阅周期，三方面了解 SaySS 使用方式。",
+          "AI_FEATURES_TITLE": "功能亮点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月，旗舰版 300GB/月，团队版 1000GB/月，按需求选择流量。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台设备，旗舰版 5 台，团队版 20 台，按使用人数匹配上线设备。",
+          "AI_FEATURE_TEXT_3": "月付或年付灵活切换，年付套餐节省更多，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "套餐流量对比",
+          "AI_FEATURE_TITLE_2": "多设备支持",
+          "AI_FEATURE_TITLE_3": "灵活订阅周期",
+          "AI_GUIDE_INTRO": "选择套餐、确认适配要求、在客户端导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用指南",
+          "AI_HERO_INTRO": "SaySS 提供 Clash 订阅服务，覆盖基础版、旗舰版和团队版三档套餐，满足个人轻量使用、多设备流媒体与游戏加速以及企业定制路由需求。",
+          "AI_HERO_SUBTITLE": "稳定 Clash 订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "基础版年付 ¥150/年",
+          "AI_HIGHLIGHT_2": "旗舰版年付 ¥350/年",
+          "AI_HIGHLIGHT_3": "团队版年付 ¥850/年",
+          "AI_PLANS_INTRO": "基础版适合个人轻量使用，旗舰版兼顾流量与专线加速，团队版面向企业多设备需求，对比后按需选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量需求、设备数量和预算，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TEXT_2": "确认设备数量与套餐支持上限匹配，查看线路类型是否满足使用场景。",
+          "AI_STEP_TEXT_3": "在 Clash 客户端中导入订阅地址，按客户端文档完成配置后即可连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅并配置",
+          "AI_VISUAL_TITLE": "SaySS Clash 订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台，按日常设备数量选择对应档位即可。",
+          "AI_FAQ_ANSWER_2": "月付适合短期体验，年付在基础版、旗舰版、团队版上分别仅需 ¥150、¥350、¥850，长期使用更省费用。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，对延迟和流媒体画质有要求的场景更合适。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中新建订阅，粘贴服务提供的订阅地址后保存并更新节点列表，具体步骤可参照客户端文档。",
+          "AI_FAQ_ANSWER_5": "先确认同时在线设备数量与每月流量需求，再对比三档套餐的流量、设备数与专线权益，选择最贴近使用习惯的一档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "SaySS 每个套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "月付和年付怎么选更划算？",
+          "AI_FAQ_QUESTION_3": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入 SaySS 订阅？",
+          "AI_FAQ_QUESTION_5": "如何判断自己适合哪一档套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nhpgjr.cn",
+    "host": "nhpgjr.cn"
+  },
+  "file_hashes": {
+    "index.html": "21e441b50da39ab56e30debc5ca02106240f0c65f439ecacca8a118177c19d7d",
+    "sitemap.xml": "61a8f14c9161fc28fd72a27646dc9352f0957748ad496b19a957b01b18287c54",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5edff373f3e11ee294c123b6e6e103094ee609f4b710f3f720f3744e1560a649",
+    "robots.txt": "01ef9496466865e17d93f483657d87a23e4fbbd245987a8c878723fb9e2fe619",
+    "5fe6e7c569e50f144d88d01529907981.txt": "951a8eb343bb23d8a37a649f5a91ade7552bfaf49476b00c97e4bff2897b7044"
+  },
+  "revision": "48da211641f885fd2a553bc77b37aac6c7d02b86ad3e25867589c6f070ca3d13"
+}
